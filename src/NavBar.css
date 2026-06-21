@@ -1,0 +1,72 @@
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 12px;
+}
+
+.logo h1 {
+    color: #E67E22;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #2C3E50;
+    font-weight: 700;
+}
+
+.nav-bar ul {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-bar ul li {
+    list-style-type: none;
+}
+
+.recipe {
+    font-weight: 600;
+}
+
+.head-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-recipes {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search-recipes-input {
+    border: 0;
+    background-color: #eee;
+    color: #000;
+    outline: 0;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+.search-recipes-btn {
+    border: 0;
+    border-radius: 999px;
+    outline: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eee;
+}
+
+.search-recipes-btn img {
+    width: 18px;
+}
+
+.user-img {
+    width: 38px;
+}
