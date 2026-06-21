@@ -1,8 +1,12 @@
 import SaladImg from './img/salad.jpeg';
-import GoToRecipeImg from './img/chef-hat.svg'
+import GoToRecipeImg from './img/chef-hat.svg';
+import React, { useState, useEffect } from 'react';
 
 
 export  default function RandomRecipe() {
+
+     const [recipes, setRecipes] = useState([]);
+     const []
     return(
         <div className="random-recipes">
                 <a className="anchor-tag" href="./recipe.html">
